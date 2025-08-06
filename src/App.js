@@ -48,6 +48,12 @@ export default function App() {
       setError("");
       return;
     }
+
+    if (currency === convertedCurrency) {
+      setConvertedAmount(1);
+      return;
+    }
+
     fetchConvertedAmount();
 
     return () => {
